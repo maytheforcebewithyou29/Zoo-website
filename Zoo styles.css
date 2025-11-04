@@ -1,0 +1,131 @@
+body{
+    background-color: #e3cca1;
+    font-family: "Trebuchet MS", Arial, Helvetica, sans-serif
+}
+
+#container{
+    width:750px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 20px;
+    background-color: #FFFF;
+    border-right: solid 2px #52331C;
+    border-left:  solid 2px #52331C;
+}
+
+/*TEXT TAG STYLES*/
+h1{
+    font-family: "Arial Black", Gadget, sans-serif;
+   font-size: 76px;
+   color: #4d331e;
+   margin-top: 0px;
+   margin-bottom: 0px;
+
+}
+h2{
+    font-weight: normal;
+    margin-top: 0px;
+    font-size: 26px;
+}
+
+h3{
+    font-weight: bold;
+    margin-top: 0px;
+    font-size: 26px;
+    color: #4d331e;
+}
+
+p{
+    font-size: 16px;
+    color: #4d331e;
+    padding: 0px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+/*MENU STYLES*/
+#menu{
+    width: 170px;
+    float: left;
+}
+
+#menu ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+#menu li{
+    background-color: #E8CC9f;
+    border: 1px solid #4D331E;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 4px;
+}
+
+/*MAIN SECTION*/
+#main{
+    margin-left: 190px;
+
+}
+
+#main h3{
+    color: #4D331E;
+    margin-bottom: 4px;
+    font-size: 24px;
+}
+
+#main p{
+    font-size: 16px;
+    margin-top:6px;
+    margin-bottom: 6px;
+}
+
+#main a:link, #main a:visited{
+    color: #900;
+    text-decoration: underline;
+}
+#main a:hover, #main a:active{
+    color: #03c;
+}
+
+/*FOOTER SECTION*/
+#footer{
+    background-color: #4D331E;
+    margin-top: 20px;
+    clear: both;/*MAKES THE FOOTER ALWAYS SIT UNDERNEATH THE MENU AND IMAGE*/
+}
+
+#footer p{
+    font-size: 14px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 0px;
+    color: #fff;
+    text-align: center;
+}
+
+#footer a:link, #footer a:visited{
+    color: #E8CC9f;
+    text-decoration: underline;
+}
+#footer a:hover, #footer a:active{
+    color: #000;
+}
+
+/*LINK STLYES*/
+a:link, a:visted{
+    color: #060;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover, a:active{
+    color: #900;
+    text-decoration: underline;
+}
+
+/*CLASS STYLES*/
+.rightfloat{
+    border:2px solid #060;
+
+}
